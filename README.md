@@ -1,9 +1,9 @@
 *This project has been created as part of the 42 curriculum by nait-sfi.*
 
-# call-me-baby
+# call-me-maybe
 
 ## Description
-`call-me-baby` is a constrained-decoding function-calling prototype built around `Small_LLM_Model` (from `llm_sdk`).  
+`call-me-maybe` is a constrained-decoding function-calling prototype built around `Small_LLM_Model` (from `llm_sdk`).  
 Its goal is to convert natural-language prompts into structured JSON function calls (`name` + `parameters`) while forcing valid function-name generation against a provided function catalog.
 
 At runtime, the program:
